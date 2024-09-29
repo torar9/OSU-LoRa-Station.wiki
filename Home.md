@@ -92,7 +92,8 @@ TTN supports various methods of getting data from end devices to server:
 
 # Server setup
 Currently Node-RED palette is already prepared for accessing data from TTN trough MQTT protocol.
-[Node-RED](https://nodered.org/) for making quickly easy solutions of IoT appplications.
+
+[Node-RED](https://nodered.org/) offers quick and easy way to connect IoT devices.
 
 The fastest and most convenient way to setup Node-RED is through [Docker-compose](https://nodered.org/docs/getting-started/docker).
 
