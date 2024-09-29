@@ -38,9 +38,9 @@ Measuring station can be compiled as either reference or normal station. Whateve
 
 Reference station supports only temperature measurement using PT1000. Normal station supports HTU21DF and Sensirion SPS30 but does not support PT1000.
 
-In case of debuging, macro DEBUG shall be enabled for serial output into the console. In case of release binary, this macro should never be enabled.
+In case of debugging, macro DEBUG shall be enabled for serial output into the console. In case of release binary, this macro should never be enabled.
  
-## Behaviour
+## Behavior
 After powering up the station, void setup() is being called first. Setup() function is used for initializing SW modules and connected sensors.
 
 After setup() function is finished, void loop() is called, this functions contains call to function os_runloop_once(). This function is responsible for activating functionality within the LMIC library.
@@ -68,6 +68,15 @@ Advanced settings:
 
 Under advanced settings, ABP activation method needs to be selected together with Class A. 
 Also it is recommended to check "skip registration on Join Server" for development purposes.
+
+Inside code following structures needs to be filled for each device:
+
+![image](https://github.com/user-attachments/assets/268a0e89-d707-4fe7-9d49-6edbfd55d4e0)
+
+These values can be found in TTN under device settings:
+
+![image](https://github.com/user-attachments/assets/1e068e06-32f5-4cad-9464-0e27b25957b9)
+
 
 ## Payload formatter
 
