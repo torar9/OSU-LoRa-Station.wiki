@@ -16,7 +16,7 @@ Following libraries are being used within the project:
 * [Adafruit MAX31865 (only reference station)](https://github.com/adafruit/Adafruit_MAX31865)
 
 ## Project build and configuration
-This project is using [Platformio](https://platformio.org/). Platformio is an open-source ecosystem for embedded development. You can easily download Platformio as an visual code extension.
+This project is using [Platformio](https://platformio.org/). Platformio is an open-source ecosystem for embedded development. You can easily download Platformio as a visual code extension.
 
 You just need to download this repository, extract and import project within visual code:
 ![image](https://github.com/user-attachments/assets/a1888e10-0a99-450b-a583-b758153f2808)
