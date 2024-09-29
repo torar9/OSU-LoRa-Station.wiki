@@ -41,7 +41,7 @@ Reference station supports only temperature measurement using PT1000. Normal sta
 In case of debuging, macro DEBUG shall be enabled for serial output into the console. In case of release binary, this macro should never be enabled.
  
 ## Behaviour
-After powering up the station, void setup() is being called first. In this function modules, sensors and LMIC library including various of callout functions mentioned below.
+After powering up the station, void setup() is being called first. Setup() function is used for initializing SW modules and connected sensors.
 
 After setup() function is finished, void loop() is called, this functions contains call to function os_runloop_once(). This function is responsible for activating functionality within the LMIC library.
 
@@ -91,7 +91,7 @@ TTN supports various methods of getting data from end devices to server:
 
 
 # Server setup
-Currently Node-RED palette is already prepared for accessing data from TTN trough MQTT protocol.
+Currently Node-RED [flow](https://github.com/torar9/OSU-LoRa-Station/blob/main/docs/node_red_ttn_flow.json) is already prepared for accessing data from TTN trough MQTT protocol.
 
 [Node-RED](https://nodered.org/) offers quick and easy way to connect IoT devices.
 
