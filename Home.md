@@ -15,7 +15,7 @@ Following libraries are being used within the project:
 * [Adafruit HTU21DF](https://github.com/adafruit/Adafruit_HTU21DF_Library)
 * [Adafruit MAX31865 (only reference station)](https://github.com/adafruit/Adafruit_MAX31865)
 
-## project build and configuration
+## Project build and configuration
 This project is using [Platformio](https://platformio.org/). Platformio is an open-source ecosystem for embedded development. You can easily download Platformio as an visual code extension.
 
 You just need to download this repository, extract and import project within visual code:
