@@ -110,7 +110,7 @@ I recommend to use [Portainer](https://docs.portainer.io/start/install-ce/server
 
 In default configuration Node-RED is accessible on http://[Server-IP]:1880/
 
-Before importing palette you need to install node-red-contrib-postgresql pallete:
+Before importing flow you need to install following node-red-contrib-postgresql palette:
 ![image](https://github.com/user-attachments/assets/1b9b2dec-ea9c-42f3-a125-1614a80f50ff)
 
 
